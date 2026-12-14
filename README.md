@@ -19,12 +19,13 @@
 ## Tech Stack
 
 <p>
-  <img height="48" src="https://skillicons.dev/icons?i=js,ts,react,next,nodejs,express,php,postgres,mysql,mongodb,firebase" alt="Core stack" />
-  <img height="48" src="./icons/supabase.svg" alt="Supabase" />
-  <img height="48" src="./icons/neon.svg" alt="Neon" />
+  <img height="48" src="https://skillicons.dev/icons?i=js,ts,react,nodejs,php,postgres,mysql,mongodb" alt="Core stack" />
 </p>
 
 <p>
+  <img height="48" src="https://skillicons.dev/icons?i=next,express,firebase" alt="Frameworks and backends" />
+  <img height="48" src="./icons/supabase.svg" alt="Supabase" />
+  <img height="48" src="./icons/neon.svg" alt="Neon" />
   <img height="48" src="https://skillicons.dev/icons?i=redux,tailwind" alt="Libraries" />
 </p>
 
