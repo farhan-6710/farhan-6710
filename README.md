@@ -18,19 +18,16 @@ Frontend engineer (SDE-2) in Hyderabad — shipping fast web & mobile products w
 
 ## Tech Stack
 
-<!-- Row 1: stack -->
 <p>
   <img height="48" src="https://skillicons.dev/icons?i=js,ts,react,next,nodejs,express,php,postgres,mysql,mongodb,firebase" alt="Core stack" />
   <img height="48" src="./icons/supabase.svg" alt="Supabase" />
   <img height="48" src="./icons/neon.svg" alt="Neon" />
 </p>
 
-<!-- Row 2: libraries -->
 <p>
   <img height="48" src="https://skillicons.dev/icons?i=redux,tailwind" alt="Libraries" />
 </p>
 
-<!-- Row 3: tools -->
 <p>
   <img height="48" src="https://skillicons.dev/icons?i=git,vscode" alt="Base tools" />
   <img height="48" src="./icons/cursor.svg" alt="Cursor" />
