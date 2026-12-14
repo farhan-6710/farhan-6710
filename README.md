@@ -7,13 +7,13 @@
 - Automate the tedious parts, contribute to open source, and keep sharpening problem solving
 
 <p>
-  <a href="https://devfarhan.com"><img height="44" src="./buttons/portfolio.svg" alt="My portfolio" /></a>
+  <a href="https://devfarhan.com"><img height="36" src="./buttons/portfolio.svg" alt="My portfolio" /></a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/itzmefarhan6710/"><img height="44" src="./buttons/linkedin.svg" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/itzmefarhan6710/"><img height="36" src="./buttons/linkedin.svg" alt="LinkedIn" /></a>
   &nbsp;
-  <a href="https://github.com/farhan-6710"><img height="44" src="./buttons/github.svg" alt="GitHub" /></a>
+  <a href="https://github.com/farhan-6710"><img height="36" src="./buttons/github.svg" alt="GitHub" /></a>
   &nbsp;
-  <a href="mailto:itz.me.farhan6710@gmail.com"><img height="44" src="./buttons/email.svg" alt="Email" /></a>
+  <a href="mailto:itz.me.farhan6710@gmail.com"><img height="36" src="./buttons/email.svg" alt="Email" /></a>
 </p>
 
 ## Tech Stack
