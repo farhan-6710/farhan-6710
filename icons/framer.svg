@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 256 256" role="img" aria-label="Framer">
+  <title>Framer</title>
+  <rect width="256" height="256" fill="#242938" rx="60"/>
+  <svg x="40.0" y="40.0" width="176" height="176" viewBox="0 0 256 384" preserveAspectRatio="xMidYMid meet">
+<path fill="#FFFFFF" d="M0 0h256v128H128zm0 128h128l128 128H128v128L0 256z"/>
+  </svg>
+</svg>

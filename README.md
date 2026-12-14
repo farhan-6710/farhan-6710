@@ -22,7 +22,8 @@
   <img height="48" src="https://skillicons.dev/icons?i=js,ts,react,nodejs,php,postgres,mysql,mongodb,next,express,firebase" alt="Tech stack" />
   <img height="48" src="./icons/supabase.svg" alt="Supabase" />
   <img height="48" src="./icons/neon.svg" alt="Neon" />
-  <img height="48" src="https://skillicons.dev/icons?i=redux,tailwind,git,vscode" alt="Libraries and tools" />
+  <img height="48" src="https://skillicons.dev/icons?i=redux,tailwind,git,vscode,figma,ps" alt="Libraries and design tools" />
+  <img height="48" src="./icons/framer.svg" alt="Framer" />
   <img height="48" src="./icons/cursor.svg" alt="Cursor" />
   <img height="48" src="./icons/copilot.svg" alt="Copilot" />
   <img height="48" src="./icons/claude.svg" alt="Claude" />
