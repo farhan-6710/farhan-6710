@@ -19,7 +19,8 @@
 ## Tech Stack
 
 <p>
-  <img height="48" src="https://skillicons.dev/icons?i=js,ts,react,nodejs,php,postgres,mysql,mongodb,next,express,firebase" alt="Tech stack" />
+  <img height="48" src="https://skillicons.dev/icons?i=js,ts,react,nodejs,flutter,postgres,mysql,mongodb,next,express,firebase" alt="Tech stack" />
+  <img height="48" src="./icons/expo.svg" alt="Expo" />
   <img height="48" src="./icons/supabase.svg" alt="Supabase" />
   <img height="48" src="./icons/neon.svg" alt="Neon" />
   <img height="48" src="https://skillicons.dev/icons?i=redux,tailwind,git,vscode,figma,ps" alt="Libraries and design tools" />
