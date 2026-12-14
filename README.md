@@ -1,6 +1,6 @@
 # Hi, I'm Farhan Ahmed
 
-Frontend engineer (SDE-2) in Hyderabad — shipping fast web & mobile products with React, Next.js, and Node.
+**Forward Deployed Engineer** with 2+ years of experience partnering with client teams to ship web, mobile and desktop apps, admin portals, and internal tools—turning complex workflows into scalable software. I own features end to end, from data models and APIs to the interfaces people use every day.
 
 - Building full-stack apps across the **MERN / PERN** stack
 - Obsessed with performance, DX, and clean architecture
