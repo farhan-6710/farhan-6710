@@ -1,10 +1,10 @@
 # Hi, I'm Farhan Ahmed
 
-**Forward Deployed Engineer** with 2+ years of experience partnering with client teams to ship web, mobile and desktop apps, admin portals, and internal tools—turning complex workflows into scalable software. I own features end to end, from data models and APIs to the interfaces people use every day.
+**Forward Deployed Engineer** in Hyderabad with 2+ years of experience partnering with client teams to ship web, mobile and desktop apps, admin portals, and internal tools—turning complex workflows into scalable software.
 
-- Building full-stack apps across the **MERN / PERN** stack
-- Obsessed with performance, DX, and clean architecture
-- Currently deep in **AI agents & automation**
+- Own features **end to end** — data models, APIs, and the interfaces people use every day
+- Built for **70+ clients worldwide**, from customer-facing apps to internal management systems
+- Automate the tedious parts, contribute to open source, and keep sharpening problem solving
 
 <p>
   <a href="https://devfarhan.com"><img height="44" src="./buttons/portfolio.svg" alt="My portfolio" /></a>
